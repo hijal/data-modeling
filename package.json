@@ -1,0 +1,32 @@
+{
+    "name": "data-modeling",
+    "version": "1.0.0",
+    "description": "Normalization, denormalization and stored counters with Postgres and Sequelize",
+    "scripts": {
+        "build": "tsc",
+        "typecheck": "tsc --noEmit",
+        "anomalies": "npm run build && node dist/anomalies.js",
+        "dashboard": "npm run build && node dist/dashboard.js",
+        "counter": "npm run build && node dist/counter.js"
+    },
+    "keywords": [
+        "data-modeling",
+        "normalization",
+        "denormalization",
+        "postgres",
+        "sequelize",
+        "typescript"
+    ],
+    "author": "hijikesh hijal",
+    "license": "ISC",
+    "type": "commonjs",
+    "devDependencies": {
+        "@types/node": "^26.6.11",
+        "typescript": "^7.0.2"
+    },
+    "dependencies": {
+        "pg": "^8.23.1",
+        "sequelize": "^6.37.8",
+        "zod": "^3.24.1"
+    }
+}
